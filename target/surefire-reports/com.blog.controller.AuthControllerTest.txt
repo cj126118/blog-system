@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.blog.controller.AuthControllerTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.841 s - in com.blog.controller.AuthControllerTest

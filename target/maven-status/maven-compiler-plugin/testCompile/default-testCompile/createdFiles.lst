@@ -1,0 +1,5 @@
+com\blog\service\BlogServiceTest.class
+com\blog\service\CommentServiceTest.class
+com\blog\controller\AuthControllerTest.class
+com\blog\controller\BlogControllerTest.class
+com\blog\controller\CommentControllerTest.class
